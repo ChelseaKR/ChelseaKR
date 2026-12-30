@@ -9,7 +9,6 @@ CHIP reporting to CMS, and California's energy-data filings. I learned the work 
 government, and I still write code.
 
 [chelseakr.com](https://chelseakr.com) ·
-[Resume (PDF)](https://chelseakr.com/files/Chelsea_Kelly-Reif_Resume.pdf) ·
 [LinkedIn](https://www.linkedin.com/in/chelseakr) · Davis, California
 
 ## Government programs I've led and shaped
@@ -75,14 +74,41 @@ would rather you take a repository's own word for its maturity than mine.
 2026-09-18: what is installable, what is live, what is a synthetic demonstration, and what is
 waiting on a person rather than on code.
 
-### Live products
+### AI evaluation, utility tariffs, and open-source validators
 
-- [Afterward](https://afterward.chelseakr.com) ([source](https://github.com/ChelseaKR/afterward)),
-  beta. 3,266 California training programs joined to the state's own job projections, in English
-  and Spanish, with no account.
+- [Gauntlet](https://chelseakr.github.io/gauntlet/)
+  ([source](https://github.com/ChelseaKR/gauntlet)), alpha. Merge-blocking YAML evaluation gates
+  for generative AI features and MCP/tool-calling agents, with AI Vital Signs telemetry, OTLP
+  spans, and evidence mapped to California's GenAI risk framework.
+- [Plumbline](https://chelseakr.github.io/plumbline/)
+  ([source](https://github.com/ChelseaKR/plumbline)), beta. Zero-dependency fail-closed audit
+  harness for public-facing chat systems across 15 scoring suites.
+- [ca-tariff-parse](https://github.com/ChelseaKR/ca-tariff-parse), alpha. Deterministic parser
+  for published California utility rate schedules (SMUD and PG&E) with verbatim citations, a
+  cited DER/EV dispatch calculator, and a read-only MCP server.
+- [GTFS Scorecard](https://gtfsscorecard.org)
+  ([source](https://github.com/ChelseaKR/gtfs-scorecard)), live beta. Daily plain-language quality
+  grades for more than 2,100 public transit feed records, with a GitHub Action, read API, and
+  read-only MCP server.
+- [ctdl-validate](https://chelseakr.github.io/ctdl-validate/)
+  ([source](https://github.com/ChelseaKR/ctdl-validate)), beta. Checks CTDL credential records
+  against the published rules before they go to the Credential Registry (PyPI, Wasm playground,
+  and Java parity port).
+- [TODS Validate](https://chelseakr.github.io/tods-validate/)
+  ([source](https://github.com/ChelseaKR/tods-validate)), beta. A validator for the Transit
+  Operational Data Standard, as a command-line tool, a GitHub Action, and a browser playground.
+
+### Public-data sites and everyday apps
+
 - [Homeroom](https://homeroom.chelseakr.com) ([source](https://github.com/ChelseaKR/homeroom)),
   live. California public school data for every active school, 10,534 of them, readable by the
   families it describes, in English and Spanish.
+- [Afterward](https://afterward.chelseakr.com) ([source](https://github.com/ChelseaKR/afterward)),
+  beta. 3,266 California training programs joined to the state's own job projections, in English
+  and Spanish, with no account.
+- [Family Greenhouse](https://familygreenhouse.net)
+  ([source](https://github.com/ChelseaKR/family-greenhouse)), live. A shared plant-care journal
+  for households: watering schedules, care tasks, and reminders. Free accounts and paid plans.
 - [Trout Truck](https://trouttruck.com)
   ([source](https://github.com/ChelseaKR/ca-fish-planting-alerts)), beta. California's trout
   planting schedule, with a stocking history for each water, rebuilt daily from the Department of
@@ -90,27 +116,9 @@ waiting on a person rather than on code.
 - [Next Home Game](https://nexthomegame.com)
   ([source](https://github.com/ChelseaKR/womens-sports-calendar)), live. Calendar feeds for WNBA,
   NWSL, PWHL, AUSL and Big Ten women's basketball, by league and team, updated nightly.
-- [Family Greenhouse](https://familygreenhouse.net)
-  ([source](https://github.com/ChelseaKR/family-greenhouse)), live. A shared plant-care journal
-  for households: watering schedules, care tasks, and reminders. Free accounts and paid plans.
 - [Transit Delivery Atlas](https://transit.chelseakr.com)
-  ([source](https://github.com/ChelseaKR/transit-delivery-atlas)), early release. A source-linked
+  ([source](https://github.com/ChelseaKR/transit-delivery-atlas)), archived. A source-linked
   crosswalk of California's transit executive order, N-7-26, directive by directive.
-
-### Open-source scorecards and validators
-
-- [GTFS Scorecard](https://gtfsscorecard.org)
-  ([source](https://github.com/ChelseaKR/gtfs-scorecard)), live beta. Daily plain-language quality
-  grades for more than 2,100 public transit feed records, with a GitHub Action and a read API.
-- [fhir-scorecard](https://fhir.chelseakr.com/)
-  ([source](https://github.com/ChelseaKR/fhir-scorecard)), beta. Daily grades for public FHIR
-  health-data endpoints, with every finding cited to the spec.
-- [TODS Validate](https://chelseakr.github.io/tods-validate/)
-  ([source](https://github.com/ChelseaKR/tods-validate)), beta. A validator for the Transit
-  Operational Data Standard, as a command-line tool, a GitHub Action, and a browser playground.
-- [ctdl-validate](https://chelseakr.github.io/ctdl-validate/)
-  ([source](https://github.com/ChelseaKR/ctdl-validate)), beta. Checks CTDL credential records
-  against the published rules before they go to the Credential Registry.
 
 Every project, with its evidence, is on [chelseakr.com/work](https://chelseakr.com/work).
 
@@ -272,6 +280,5 @@ systems routinely fail.
 
 ## Where my attention is
 
-CiviForm, and the repositories above. **I am not consulting and I am not looking for a role.**
-Reach me through [chelseakr.com](https://chelseakr.com) or
-[LinkedIn](https://www.linkedin.com/in/chelseakr).
+CiviForm, and the repositories above. I am not consulting. Reach me through
+[chelseakr.com](https://chelseakr.com) or [LinkedIn](https://www.linkedin.com/in/chelseakr).
