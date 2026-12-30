@@ -61,7 +61,8 @@ site *is* the thing:
 - [gtfsscorecard.org](https://gtfsscorecard.org) — daily GTFS scorecards
 - [afterward.chelseakr.com](https://afterward.chelseakr.com) — California training programs
 - [homeroom.chelseakr.com](https://homeroom.chelseakr.com) — California school pages
-- [fhir.chelseakr.com](https://fhir.chelseakr.com) — FHIR endpoint scorecard
+- [`fhir-scorecard`](https://github.com/ChelseaKR/fhir-scorecard) — FHIR endpoint scorecard
+  (hosted site retired after 2026-09-18; CLI and report generator remain public)
 - [nearmiss.chelseakr.com/fars/national/](https://nearmiss.chelseakr.com/fars/national/) — the
   FARS conflict atlas
 - [familygreenhouse.net](https://familygreenhouse.net) — household plant care

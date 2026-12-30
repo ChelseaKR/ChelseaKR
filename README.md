@@ -1,6 +1,6 @@
 # Chelsea Kelly-Reif 🏳️‍⚧️
 
-**Engineering leader for government digital services.**
+**Engineering leader for regulated platforms and public-interest digital services.**
 Director of Engineering for [CiviForm](https://github.com/civiform/civiform) at
 [Exygy](https://github.com/Exygy).
 
@@ -74,7 +74,7 @@ would rather you take a repository's own word for its maturity than mine.
 2026-09-18: what is installable, what is live, what is a synthetic demonstration, and what is
 waiting on a person rather than on code.
 
-### AI evaluation, utility tariffs, and open-source validators
+### AI evaluation, healthcare and utility validators
 
 - [Gauntlet](https://chelseakr.github.io/gauntlet/)
   ([source](https://github.com/ChelseaKR/gauntlet)), alpha. Merge-blocking YAML evaluation gates
@@ -86,6 +86,10 @@ waiting on a person rather than on code.
 - [ca-tariff-parse](https://github.com/ChelseaKR/ca-tariff-parse), alpha. Deterministic parser
   for published California utility rate schedules (SMUD and PG&E) with verbatim citations, a
   cited DER/EV dispatch calculator, and a read-only MCP server.
+- [fhir-scorecard](https://github.com/ChelseaKR/fhir-scorecard), alpha. Operational scorecard for
+  publicly observable FHIR R4 endpoints: reachability, capability-statement transparency, and
+  declared interoperability readiness, graded from public metadata and SMART discovery documents
+  alone without touching patient data.
 - [GTFS Scorecard](https://gtfsscorecard.org)
   ([source](https://github.com/ChelseaKR/gtfs-scorecard)), live beta. Daily plain-language quality
   grades for more than 2,100 public transit feed records, with a GitHub Action, read API, and
@@ -178,11 +182,11 @@ group has one worth reading first.
 - **Education and workforce.** Start with [`afterward`](https://github.com/ChelseaKR/afterward).
   Then `disclosed`, `homeroom`, `chalkline`.
 - **Evaluation gates and receipts.** Start with
-  [`plumbline`](https://github.com/ChelseaKR/plumbline). Then `gauntlet`, `cairn`, `sprout`,
+  [`gauntlet`](https://github.com/ChelseaKR/gauntlet). Then `plumbline`, `cairn`, `sprout`,
   `outcome-receipts`, `obligation-receipts`, `exitdrill`.
 - **Community and personal tools.** Start with
   [`habitable`](https://github.com/ChelseaKR/habitable). Then `ledger`, `swelter`, `nearmiss`,
-  `id-churn-sentinel`, `davis-bike-hazard-map`, `queer-the-stacks`, `encore`, `family-greenhouse`,
+  `davis-bike-hazard-map`, `queer-the-stacks`, `encore`, `family-greenhouse`,
   `olive-bark-logger`, `lavender-rotation`.
 
 ## Six that show the range
@@ -244,10 +248,10 @@ again.
 That same shape turned up again and again elsewhere, every instance green at the time.
 [`ceqa-preflight`](https://github.com/ChelseaKR/ceqa-preflight/commit/95db489acfb5) printed four
 PASS lines over a package whose PDFs had all timed out, one of them affirmatively clearing a
-document it had never opened. A weekly monitor in
-[`id-churn-sentinel`](https://github.com/ChelseaKR/id-churn-sentinel/commit/ad9a9cdf2472) went
-green four weeks running while zero of its 152 sources were eligible to check, because observing
-nothing emitted the same signals as observing no change.
+document it had never opened. An availability reader in
+[`fhir-scorecard`](https://github.com/ChelseaKR/fhir-scorecard/commit/a3b6675) tested truthiness
+on a rolling observation window, so the string `"false"` counted as a day a named healthcare
+organization's FHIR endpoint answered.
 
 I have written the whole class up, with nine instances and the fix commits attached, in
 [The confident zero](docs/the-confident-zero.md). It includes the part that is least flattering
