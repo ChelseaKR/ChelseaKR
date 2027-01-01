@@ -65,14 +65,14 @@ CiviForm I supervise two Google.org fellowship workstreams alongside the enginee
 
 Independent work on my own time, built in the open on public data. The status beside each one says
 how far along it is. Most of my public repositories are measurement tools: validators,
-scorecards, and evaluation harnesses pointed at real transit feeds, hospital price files,
-health-plan APIs, credential records, college disclosures, and California energy filings. These
-are personal projects with no proprietary or client material in them.
+scorecards, and evaluation harnesses pointed at real transit feeds, health-plan APIs, credential
+records, electricity rate schedules, and California energy filings. These are personal projects
+with no proprietary or client material in them.
 They are not CiviForm or Exygy work, and nothing in them speaks for either. Most are pre-1.0, and I
 would rather you take a repository's own word for its maturity than mine.
-[State of the portfolio](docs/state-of-the-portfolio.md) is the honest map, re-measured on
-2026-09-18: what is installable, what is live, what is a synthetic demonstration, and what is
-waiting on a person rather than on code.
+[State of the portfolio](docs/state-of-the-portfolio.md) is a snapshot from 2026-09-18: what was
+installable, what was live, what was a synthetic demonstration, and what was waiting on a person
+rather than on code. I have archived several of the projects it covers since then.
 
 ### AI evaluation, healthcare and utility validators
 
@@ -80,13 +80,11 @@ waiting on a person rather than on code.
   ([source](https://github.com/ChelseaKR/gauntlet)), alpha. Merge-blocking YAML evaluation gates
   for generative AI features and MCP/tool-calling agents, with AI Vital Signs telemetry, OTLP
   spans, and evidence mapped to California's GenAI risk framework.
-- [Plumbline](https://chelseakr.github.io/plumbline/)
-  ([source](https://github.com/ChelseaKR/plumbline)), beta. Zero-dependency fail-closed audit
-  harness for public-facing chat systems across 15 scoring suites.
 - [ca-tariff-parse](https://github.com/ChelseaKR/ca-tariff-parse), alpha. Deterministic parser
   for published California utility rate schedules (SMUD and PG&E) with verbatim citations, a
   cited DER/EV dispatch calculator, and a read-only MCP server.
-- [fhir-scorecard](https://github.com/ChelseaKR/fhir-scorecard), alpha. Operational scorecard for
+- [fhir-scorecard](https://chelseakr.github.io/fhir-scorecard/)
+  ([source](https://github.com/ChelseaKR/fhir-scorecard)), alpha. Operational scorecard for
   publicly observable FHIR R4 endpoints: reachability, capability-statement transparency, and
   declared interoperability readiness, graded from public metadata and SMART discovery documents
   alone without touching patient data.
@@ -96,8 +94,8 @@ waiting on a person rather than on code.
   read-only MCP server.
 - [ctdl-validate](https://chelseakr.github.io/ctdl-validate/)
   ([source](https://github.com/ChelseaKR/ctdl-validate)), beta. Checks CTDL credential records
-  against the published rules before they go to the Credential Registry (PyPI, Wasm playground,
-  and Java parity port).
+  against the published rules before they go to the Credential Registry (PyPI and a browser
+  playground).
 - [TODS Validate](https://chelseakr.github.io/tods-validate/)
   ([source](https://github.com/ChelseaKR/tods-validate)), beta. A validator for the Transit
   Operational Data Standard, as a command-line tool, a GitHub Action, and a browser playground.
@@ -108,8 +106,8 @@ waiting on a person rather than on code.
   live. California public school data for every active school, 10,534 of them, readable by the
   families it describes, in English and Spanish.
 - [Afterward](https://afterward.chelseakr.com) ([source](https://github.com/ChelseaKR/afterward)),
-  beta. 3,266 California training programs joined to the state's own job projections, in English
-  and Spanish, with no account.
+  beta. 3,266 California training programs, 3,250 of them joined to the state's own job
+  projections, in English and Spanish, with no account.
 - [Family Greenhouse](https://familygreenhouse.net)
   ([source](https://github.com/ChelseaKR/family-greenhouse)), live. A shared plant-care journal
   for households: watering schedules, care tasks, and reminders. Free accounts and paid plans.
@@ -120,9 +118,6 @@ waiting on a person rather than on code.
 - [Next Home Game](https://nexthomegame.com)
   ([source](https://github.com/ChelseaKR/womens-sports-calendar)), live. Calendar feeds for WNBA,
   NWSL, PWHL, AUSL and Big Ten women's basketball, by league and team, updated nightly.
-- [Transit Delivery Atlas](https://transit.chelseakr.com)
-  ([source](https://github.com/ChelseaKR/transit-delivery-atlas)), archived. A source-linked
-  crosswalk of California's transit executive order, N-7-26, directive by directive.
 
 Every project, with its evidence, is on [chelseakr.com/work](https://chelseakr.com/work).
 
@@ -161,9 +156,10 @@ Upstream, MobilityData merged a
 to the Transit Operational Data Standard and an
 [awesome-transit listing](https://github.com/MobilityData/awesome-transit/pull/387). A
 [conformance-language clarification](https://github.com/MobilityData/transit-operational-data-standard/pull/156),
-a [second awesome-transit listing](https://github.com/MobilityData/awesome-transit/pull/389), and
-a [Transitland feed-archival PR](https://github.com/transitland/transitland-atlas/pull/2098) are
-open. Five small contributions, two of them merged. That is the whole claim.
+and a [second awesome-transit listing](https://github.com/MobilityData/awesome-transit/pull/389)
+have been merged since. A
+[Transitland feed-archival PR](https://github.com/transitland/transitland-atlas/pull/2098) was
+closed without merging. Five small contributions, four of them merged. That is the whole claim.
 
 ## Where to start
 
@@ -171,30 +167,22 @@ There are more repositories here than anyone wants to browse. They fall into six
 group has one worth reading first.
 
 - **Transit data.** Start with [`gtfs-scorecard`](https://github.com/ChelseaKR/gtfs-scorecard).
-  Then `tods-validate`, `fare-policy-assistant`, `transit-delivery-atlas`.
+  Then `tods-validate`, `fare-policy-assistant`.
 - **California filings and public records.** Start with
-  [`qfer-preflight`](https://github.com/ChelseaKR/qfer-preflight). Then `power-content-check`,
-  `ca-tariff-parse`, `ceqa-preflight`, `permit-bearings`, `perimeter`,
-  `wildfire-service-territory-overlap`.
+  [`qfer-preflight`](https://github.com/ChelseaKR/qfer-preflight). Then `ca-tariff-parse`,
+  `permit-bearings`, `perimeter`.
 - **Standards conformance.** Start with
   [`ctdl-validate`](https://github.com/ChelseaKR/ctdl-validate). Then `oscal-validate`,
-  `fhir-scorecard`, `mrf-honest`, `ctdl-validate-jvm`.
+  `fhir-scorecard`.
 - **Education and workforce.** Start with [`afterward`](https://github.com/ChelseaKR/afterward).
-  Then `disclosed`, `homeroom`, `chalkline`.
+  Then `homeroom`, `chalkline`.
 - **Evaluation gates and receipts.** Start with
-  [`gauntlet`](https://github.com/ChelseaKR/gauntlet). Then `plumbline`, `cairn`, `sprout`,
-  `outcome-receipts`, `obligation-receipts`, `exitdrill`.
+  [`gauntlet`](https://github.com/ChelseaKR/gauntlet). Then `sprout`, `outcome-receipts`.
 - **Community and personal tools.** Start with
-  [`habitable`](https://github.com/ChelseaKR/habitable). Then `ledger`, `swelter`, `nearmiss`,
-  `davis-bike-hazard-map`, `queer-the-stacks`, `encore`, `family-greenhouse`,
-  `olive-bark-logger`, `lavender-rotation`.
+  [`habitable`](https://github.com/ChelseaKR/habitable). Then `family-greenhouse`,
+  `queer-the-stacks`, `encore`, `olive-bark-logger`.
 
 ## Six that show the range
-
-Most are pre-1.0, and I would rather you take a repository's own word for its maturity than mine.
-[State of the portfolio](docs/state-of-the-portfolio.md) is the honest map, re-measured on
-2026-09-18: what is installable, what is live, what is a synthetic demonstration, and what is
-waiting on a person rather than on code.
 
 - **[GTFS Scorecard](https://github.com/ChelseaKR/gtfs-scorecard)** (live at
   [gtfsscorecard.org](https://gtfsscorecard.org)) grades more than 2,100 curated transit feed
@@ -216,17 +204,20 @@ waiting on a person rather than on code.
   it returned forty ERROR findings, every one tracing to an inconsistency inside CTDL's own schema
   encoding rather than to a publisher's mistake. That is a finding about the tool as much as about
   the corpus, and the write-up leads with it.
-- **[afterward](https://github.com/ChelseaKR/afterward)** joins 3,266 California training programs
-  reported under WIOA to the state's own ten-year projection for the occupation each leads to, in
-  English and Spanish, with no account and no tracking. A suppressed or unreported outcome never
+- **[afterward](https://github.com/ChelseaKR/afterward)** lists 3,266 California training programs
+  reported under WIOA and joins 3,250 of them to the state's own ten-year projection for the
+  occupation each leads to, in English and Spanish, with no account. The site counts visits with
+  Google Analytics, which you can opt out of in the footer. A suppressed or unreported outcome never
   renders as zero, and how much the join actually covers is a published output rather than a
   footnote.
-- **[fare-policy-assistant](https://github.com/ChelseaKR/fare-policy-assistant)** answers rider
-  questions about reduced-fare policy over a corpus covering eighteen California transit agencies.
-  The assistant exists so that the public evaluation harness has something to evaluate: 385 cases,
+- **[fare-policy-assistant](https://github.com/ChelseaKR/fare-policy-assistant)** was built to answer
+  rider questions about reduced-fare policy over a corpus covering eighteen California transit
+  agencies. The rider assistant is offline and the repository is in maintenance. What stays public
+  is the evaluation harness: 385 cases,
   versioned prompts, a committed regression baseline, merge-blocking refusal and grounding gates,
   and a standing record of what it has not measured, including that none of its 28 Spanish answers
-  has been rated.
+  has been rated. Its nightly full run is currently failing, and the
+  [results page](https://evals.chelseakr.com) says so.
 - **[habitable](https://github.com/ChelseaKR/habitable)** makes habitability evidence for tenant
   unions tamper-evident with content hashes and RFC 3161 timestamps, then syncs peer to peer under
   end-to-end encryption so there is no central holder to subpoena. Its own README says not to rely
@@ -237,21 +228,18 @@ waiting on a person rather than on code.
 A tool that grades other people's work has no business shipping a check that cannot fail. Hunting
 those down in my own repositories is a standing part of how I build.
 
-[`plumbline`](https://github.com/ChelseaKR/plumbline) is a fail-closed audit harness. A target that
-returned 174 empty responses scored 1.0000 on groundedness, privacy, representational harms,
-fairness and cross-language, and the gate exited PASS on that alone, because each of those checks
-is phrased as the absence of a bad thing and silence satisfies all of them.
-[The fix](https://github.com/ChelseaKR/plumbline/commit/5caf8e5b36094e9693e440dbd9a83d2dab0c34a7)
-splits the two kinds of check apart, and a test now fails the build if a silent target ever passes
-again.
+One of my evaluation harnesses, now archived, was built to fail closed. A target that returned 174
+empty responses scored 1.0000 on groundedness, privacy, representational harms, fairness and
+cross-language, and the gate exited PASS on that alone, because each of those checks is phrased as
+the absence of a bad thing and silence satisfies all of them. The fix split the two kinds of check
+apart, and added a test that fails the build if a silent target ever passes again.
 
-That same shape turned up again and again elsewhere, every instance green at the time.
-[`ceqa-preflight`](https://github.com/ChelseaKR/ceqa-preflight/commit/95db489acfb5) printed four
-PASS lines over a package whose PDFs had all timed out, one of them affirmatively clearing a
-document it had never opened. An availability reader in
-[`fhir-scorecard`](https://github.com/ChelseaKR/fhir-scorecard/commit/a3b6675) tested truthiness
-on a rolling observation window, so the string `"false"` counted as a day a named healthcare
-organization's FHIR endpoint answered.
+That same shape turned up again and again elsewhere, every instance green at the time. A
+filing-package checker, also archived since, printed four PASS lines over a package whose PDFs had
+all timed out, one of them affirmatively clearing a document it had never opened. An availability
+reader in [`fhir-scorecard`](https://github.com/ChelseaKR/fhir-scorecard/commit/a3b6675) tested
+truthiness on a rolling observation window, so the string `"false"` counted as a day a named
+healthcare organization's FHIR endpoint answered.
 
 I have written the whole class up, with nine instances and the fix commits attached, in
 [The confident zero](docs/the-confident-zero.md). It includes the part that is least flattering
