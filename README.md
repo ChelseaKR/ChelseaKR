@@ -70,9 +70,9 @@ records, electricity rate schedules, and California energy filings. These are pe
 with no proprietary or client material in them.
 They are not CiviForm or Exygy work, and nothing in them speaks for either. Most are pre-1.0, and I
 would rather you take a repository's own word for its maturity than mine.
-[State of the portfolio](docs/state-of-the-portfolio.md) is a snapshot from 2026-09-18: what was
-installable, what was live, what was a synthetic demonstration, and what was waiting on a person
-rather than on code. I have archived several of the projects it covers since then.
+[State of the portfolio](docs/state-of-the-portfolio.md) is the honest map, measured on
+2027-01-01: what is installable, what is live, what is archived, what is a synthetic
+demonstration, and what is waiting on a person rather than on code.
 
 ### AI evaluation, healthcare and utility validators
 
