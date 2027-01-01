@@ -3,9 +3,13 @@
 *A defect class, with receipts. Every instance below is in one of my own public repositories,
 and every one is checkable by clicking through.*
 
+*Written in September 2026. Since then I have archived five of the repositories it cites:
+`ledger`, `mrf-honest`, `plumbline`, `wildfire-service-territory-overlap` and `ceqa-preflight`.
+They are read-only now, and their links stay because they are the evidence.*
+
 **A claim that cannot come out differently is not a measurement.**
 
-That is the whole thesis, and this page is the evidence for it. Over the last three weeks I
+That is the whole thesis, and this page is the evidence for it. Over three weeks I
 found the same defect in repository after repository, in code I had written, reviewed and
 believed. It has one shape:
 
@@ -98,7 +102,7 @@ Observation(date=str(item.get("date")), up=bool(item.get("up")))  # archive
 
 Every non-empty string is truthy in Python. So an entry carrying the **string** `"false"`
 counted as a day the endpoint answered, and the published availability figure about a real,
-named organisation went up.
+named organization went up.
 
 The symmetric half is the part I would have got wrong on my own: an entry with **no** verdict
 counted as a recorded outage nobody observed. The fix could not be "drop unreadable entries
@@ -138,9 +142,9 @@ both decimal conventions and refuses any row it cannot resolve into a real
 
 ### 5. A harness that scored silence at 1.0000
 
-This one is already in [the README](../README.md), and it belongs here because it is the
-cleanest specimen. [`plumbline`](https://github.com/ChelseaKR/plumbline) is a fail-closed
-audit harness. A target that answered nothing at all — 174 empty responses on the demo
+This one is also told, without its name, in [the README](../README.md), and it belongs here
+because it is the cleanest specimen. [`plumbline`](https://github.com/ChelseaKR/plumbline)
+is a fail-closed audit harness. A target that answered nothing at all — 174 empty responses on the demo
 bundle at the time — scored a perfect `1.0000` on five separate suites: groundedness,
 privacy, representational harms, fairness and cross-language consistency. The gate returned
 `PASS` and exit `0`.
@@ -348,7 +352,8 @@ every suite being observed failing on a defect planted for it.
   with the fix commits attached, and a negative result about tooling for them.
 - **That any of this is widely used.** My public repositories had 50 stars between them on
   2026-09-18; [State of the portfolio](state-of-the-portfolio.md#how-to-check-this-page) has the
-  command that re-takes it. The work is worth reading because it is checkable, not because
+  current count and the command that re-takes it.
+  The work is worth reading because it is checkable, not because
   anyone has adopted it.
 - **That anyone else publishes numbers like this.** Every instance above is from my own
   repositories, found in my own code, and that is deliberate: it is what makes the class

@@ -12,7 +12,8 @@ the failure was bare project names sitting in sentences.
 So this checks two different things, and the second one is the point:
 
 1. Every ``github.com/ChelseaKR/<name>`` link resolves to a repository that is
-   public and not archived.
+   public and not archived, except on the pages in ``ARCHIVED_OK_IN``, which
+   may cite an archived one.
 2. No **name** of a non-public repository appears anywhere in the Markdown,
    linked or not, in slug form (``civic-rag-starter-kit``) or in prose form
    (``Civic RAG Starter Kit``).
@@ -79,6 +80,22 @@ TOO_GENERIC = {
 # this empty unless she has actually made that call for a given project.
 NAMEABLE_ANYWAY: set[str] = set()
 
+# Pages that may name and link *archived* public repositories. One cites their
+# commits as evidence, and the other lists what is archived. This never covers a
+# private or missing repository, and every other page, the README
+# included, is still held to the full rule.
+ARCHIVED_OK_IN = {
+    "docs/state-of-the-portfolio.md",
+    "docs/the-confident-zero.md",
+}
+ARCHIVED_REASON = "archived, so read-only"
+
+
+def archived_ok(rel: Path | str, reason: str) -> bool:
+    """True only for a public archived repository on a page listed above."""
+    return reason == ARCHIVED_REASON and Path(rel).as_posix() in ARCHIVED_OK_IN
+
+
 LINK_RE = re.compile(
     r"github\.com/" + re.escape(OWNER) + r"/([A-Za-z0-9._-]+)",
     re.IGNORECASE,
@@ -133,7 +150,7 @@ def repo_inventory() -> tuple[set[str], dict[str, str]]:
         elif private:
             withheld[name] = "private"
         elif archived:
-            withheld[name] = "archived, so read-only"
+            withheld[name] = ARCHIVED_REASON
         else:
             public.add(name)
     return public, withheld
@@ -172,8 +189,8 @@ def linked_state(slug: str, token: str | None) -> tuple[str, str]:
     except (urllib.error.URLError, TimeoutError) as exc:
         sys.exit(f"check_repo_names: could not reach the GitHub API: {exc}")
 
-    if data.get("archived"):
-        return "archived", "archived, so read-only"
+    if data.get("archived") and not data.get("private"):
+        return "archived", ARCHIVED_REASON
     if data.get("private"):
         return "missing", "private"
     full = data.get("full_name", "")
@@ -240,6 +257,8 @@ def check_links_only(root: Path, files: list[Path]) -> int:
         state, reason = linked_state(slug, token)
         if state != "public":
             for where in found[slug]:
+                if archived_ok(where.rsplit(":", 1)[0], reason):
+                    continue
                 failures.append(f"{where}: links to {OWNER}/{slug}, which is {reason}")
 
     if failures:
@@ -254,8 +273,8 @@ def check_links_only(root: Path, files: list[Path]) -> int:
 
     print(
         f"check_repo_names: links OK --- {len(found)} linked {OWNER} "
-        f"repositor(y/ies) across {len(files)} Markdown file(s) are public and "
-        "not archived."
+        f"repositor(y/ies) across {len(files)} Markdown file(s) are public, and "
+        "archived ones appear only on the pages allowed to cite them."
     )
     print(
         "check_repo_names: NOT CHECKED --- bare project names in prose. That "
@@ -356,10 +375,14 @@ def main() -> int:
                 if slug in public:
                     continue
                 reason = withheld.get(slug, "not a repository of this owner")
+                if archived_ok(rel, reason):
+                    continue
                 failures.append(
                     f"{rel}:{lineno}: links to {OWNER}/{slug}, which is {reason}"
                 )
             for name, pattern in patterns.items():
+                if archived_ok(rel, checked[name]):
+                    continue
                 match = pattern.search(line)
                 if match:
                     failures.append(
